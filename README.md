@@ -1,6 +1,4 @@
 # Voltage---Current-Characteristics-of-LED/LASER
-# SHIYAM KUMAR S
-# 212223060260
 # Fiber Optic LED and LASER Characteristics
 
 ## AIM
